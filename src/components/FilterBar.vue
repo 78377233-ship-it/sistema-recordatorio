@@ -1,4 +1,9 @@
-<template>
+archQuery', $event.target.value)" />
+         <button v-if="searchQuery" @click="clearSearch" class="absolute inset-y-0 right-0 pr-3 flex items-center">
+            <svg class="w-4 h-4 text-gray-400 hover:text-gray-600" fill="none" stroke="currentColor"
+               viewBox="0 0 24 24">
+               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+            <template>
    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-4 space-y-4">
       <!-- Search Bar -->
       <div class="relative">
@@ -10,12 +15,7 @@
          </div>
          <input :value="searchQuery" type="text" placeholder="Buscar recordatorios..."
             class="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200 placeholder-gray-400"
-            @input="$emit('update:searchQuery', $event.target.value)" />
-         <button v-if="searchQuery" @click="clearSearch" class="absolute inset-y-0 right-0 pr-3 flex items-center">
-            <svg class="w-4 h-4 text-gray-400 hover:text-gray-600" fill="none" stroke="currentColor"
-               viewBox="0 0 24 24">
-               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-            </svg>
+            @input="$emit('update:se</svg>
          </button>
       </div>
 
@@ -127,7 +127,7 @@ const getCategoryLabel = (value) => {
 
 const getFilterLabel = (value) => {
    const filter = dateFilters.find(f => f.value === value);
-   return filter ? filter : '';
+   return filter ? filter.label : '';
 };
 
 const clearSearch = () => {
